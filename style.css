@@ -1,0 +1,121 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 1080px;
+    width: 1920px;
+
+    padding: 0;
+}
+
+.Control  {
+    background-color: azure;
+}
+
+.Control {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height: 1000px;
+    width: 1920px;
+}
+
+.Buttons {
+    display: flex;
+    flex-direction: row;
+}
+
+.ChristmasModel {
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+
+    border-radius: 250px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ChristmasModel iframe {
+    height: 100vh;
+    width: 200vw;
+    aspect-ratio: 1/1;
+}
+
+
+
+.ChristmasModel #ModelTurning {
+  animation-name: Rotation;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  transform-origin: center;
+}
+
+@keyframes Rotation {
+  from {
+    -webkit-transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(359deg);
+  }
+}
+
+.linear {
+  animation-timing-function: linear;
+}
+
+
+@keyframes NoRotation {
+  from {
+    -webkit-transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(0deg);
+  }
+}
+
+
+.ChristmasModel #ModelStill {
+    animation-name: NoRotation;
+    animation-duration: 1s;
+}
+
+
+
+.MusicFile {
+    background-color: rebeccapurple;
+}
+
+.FakeMusicVisualizer {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: start;
+
+    flex-wrap: wrap;
+
+    height: 0px;
+    width: 1920px;
+
+    background-color: red;
+}
+
+.FakeMusicVisualizer canvas {
+    background-color: blue;
+}
+
+
+#MusicVisualizerTopLeft,
+#MusicVisualizerTopRight,
+#MusicVisualizerBottomLeft,
+#MusicVisualizerBottomRight {
+    background-color: aliceblue;
+}
+
+

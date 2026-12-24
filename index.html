@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="Control">
+        <div class="Buttons">
+            <input type="file" id="MusicFile" accept="audio/*" placeholder="Music title">
+            <audio id="AudioOutput" controls></audio>
+        </div>
+
+
+        <div class="ChristmasModel">
+            <iframe id="ModelStill" title="Final assembly" frameborder="0" allowfullscreen mozallowfullscreen="true"
+                webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+                execution-while-out-of-viewport execution-while-not-rendered web-share
+                src="https://sketchfab.com/models/69e79d2f8a164da0a813ec81221d0802/embed?autostart=1&transparent=1">
+            </iframe>
+        </div>
+    </div>
+
+
+
+    <div class="FakeMusicVisualizer">
+        <canvas id="MusicVisualizerTopLeft" height="1080" ; width="1920" ;></canvas>
+    </div>
+
+
+
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
